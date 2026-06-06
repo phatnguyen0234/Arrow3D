@@ -60,28 +60,64 @@ Thông tin người chơi nhìn thấy trong gameplay:
 
 ## Hình ảnh minh họa
 
-Ảnh chụp 3D chưa có file local trong workspace tại thời điểm mình tách repo, nên mình đã tạo sẵn thư mục `Docs/Screenshots/` và naming manifest để thêm ảnh vào mà không phải sửa cấu trúc repo.
+Màn Home với trạng thái `Continue` ở level 1:
 
-Các tên file nên dùng:
+![Home Level 1 Continue](Docs/Screenshots/home-level-1-continue.png)
 
-- `home-level-1-continue.png`
-- `gameplay-level-1-flat.png`
-- `gameplay-level-1-shell.png`
-- `gameplay-level-1-rotated.png`
-- `home-level-2-play.png`
-- `gameplay-level-2-collision-a.png`
-- `gameplay-level-2-collision-b.png`
-- `gameplay-level-7.png`
-- `gameplay-level-7-collision.png`
-- `gameplay-level-8.png`
-- `gameplay-level-8-collision.png`
-- `home-level-8-continue.png`
-- `gameplay-level-9.png`
-- `gameplay-level-10.png`
+Level 1 ở góc nhìn phẳng, tập trung vào đường đi trên bề mặt đầu tiên:
+
+![Gameplay Level 1 Flat](Docs/Screenshots/gameplay-level-1-flat.png)
+
+Level 1 khi khối đã hiện outer shell rõ hơn:
+
+![Gameplay Level 1 Shell](Docs/Screenshots/gameplay-level-1-shell.png)
+
+Level 1 với board đã được xoay để đọc đường đi trên nhiều mặt:
+
+![Gameplay Level 1 Rotated](Docs/Screenshots/gameplay-level-1-rotated.png)
+
+Màn Home với trạng thái `Play` ở level 2:
+
+![Home Level 2 Play](Docs/Screenshots/home-level-2-play.png)
+
+Level 2 trong trạng thái va chạm và mất tim:
+
+![Gameplay Level 2 Collision A](Docs/Screenshots/gameplay-level-2-collision-a.png)
+
+Một góc va chạm khác ở level 2:
+
+![Gameplay Level 2 Collision B](Docs/Screenshots/gameplay-level-2-collision-b.png)
+
+Level 7 với shape dài và nhiều cụm đường đi nối tiếp:
+
+![Gameplay Level 7](Docs/Screenshots/gameplay-level-7.png)
+
+Level 7 khi một arrow lỗi được highlight:
+
+![Gameplay Level 7 Collision](Docs/Screenshots/gameplay-level-7-collision.png)
+
+Level 8 với shape phức tạp hơn và khoảng trống giữa các khối:
+
+![Gameplay Level 8](Docs/Screenshots/gameplay-level-8.png)
+
+Level 8 khi xảy ra va chạm ở cụm bên trái:
+
+![Gameplay Level 8 Collision](Docs/Screenshots/gameplay-level-8-collision.png)
+
+Màn Home với trạng thái `Continue` ở level 8:
+
+![Home Level 8 Continue](Docs/Screenshots/home-level-8-continue.png)
+
+Level 9:
+
+![Gameplay Level 9](Docs/Screenshots/gameplay-level-9.png)
+
+Level 10:
+
+![Gameplay Level 10](Docs/Screenshots/gameplay-level-10.png)
 
 ## Chạy project
 
 1. Mở project bằng `Unity 2022.3.62f3`.
 2. Mở scene `Assets/_Project/Scenes/CubePrototype.unity`.
 3. Nhấn `Play` trong Unity Editor.
-4. Nếu muốn hoàn thiện phần minh họa trên GitHub, lưu screenshot 3D vào `Docs/Screenshots/` theo đúng tên file ở trên.
