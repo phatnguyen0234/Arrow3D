@@ -1,0 +1,87 @@
+# Arrow3D
+
+Arrow3D là prototype puzzle 3D xây bằng Unity, nơi người chơi quan sát các mũi tên chạy trên bề mặt khối voxel, xoay board để nhìn rõ hình khối và chạm đúng arrow để giải toàn bộ màn chơi. Dự án tập trung vào đọc hướng di chuyển trên mặt khối 3D, phát hiện va chạm, quản lý số tim và lưu lại phiên chơi đang dở.
+
+## Tính năng
+
+- Gameplay puzzle 3D theo bề mặt voxel: mũi tên di chuyển dọc các mặt ngoài của khối thay vì trên mặt phẳng 2D.
+- Có thể xoay khối trực tiếp bằng kéo chuột và zoom camera bằng cuộn chuột để quan sát hướng đi trên nhiều mặt.
+- Cơ chế click chọn arrow theo raycast vào hitbox runtime trên bề mặt model.
+- Hệ thống va chạm và rollback: khi arrow đụng đường đã bị chiếm, game hiển thị lỗi, trừ tim và đưa arrow về trạng thái gốc.
+- Hệ thống save/load runtime: lưu level đang chơi dở, số tim còn lại, tiến độ clear và trạng thái từng arrow.
+- Home flow có `Play` / `Continue` theo trạng thái save hiện tại.
+- Bộ dữ liệu level 3D tách riêng bằng `VoxelLevelConfig` và `VoxelLevelDatabase`.
+- Có pipeline generator/validator cho level voxel để thử nghiệm sinh level và kiểm tra độ hợp lệ của đường đi.
+
+## Công nghệ
+
+- `Unity 2022.3.62f3`
+- `C#`
+- `ScriptableObject` cho `VoxelLevelConfig`, `VoxelLevelDatabase` và profile generation
+- `Unity UI` + `TextMeshPro` cho Home / Gameplay HUD
+- `Physics` + `Raycast` / `SphereCast` cho click chọn arrow và xử lý va chạm
+- Runtime mesh generation cho outer shell của khối voxel
+- `PlayerPrefs` cho save progress và run-state
+
+## Kiến trúc
+
+Dự án 3D hiện được chia thành các nhóm chính:
+
+- `Voxel`: runtime chính của game 3D, gồm flow level, save/load, board rotation, arrow movement, occupancy và UI gameplay.
+- `VoxelGeneration`: sinh level voxel, validate continuity/coverage và chấm dữ liệu cho prototype 3D.
+- `Cube`: các kiểu dữ liệu và utility hỗ trợ biểu diễn mặt khối, hướng mặt và một số prototype/generator liên quan đến hình học cube.
+- `Data/VoxelLevels`: database level 3D và các asset level để load trực tiếp trong scene.
+- `Prefabs/Voxel`: prefab block dùng để dựng khối voxel khi cần.
+
+Luồng chính của game:
+
+- `VoxelLevelFlowController` điều phối Home, Gameplay, save/load và chuyển level tiếp theo.
+- `VoxelLevelLoader` lấy level hiện tại từ `VoxelLevelDatabase`.
+- `VoxelLevelBuilder` dựng hình khối voxel, outer shell và sinh toàn bộ arrow runtime của màn.
+- `VoxelBoardRotator` cho phép người chơi xoay board 3D và zoom camera trong lúc quan sát.
+- `VoxelArrowMovement` điều khiển từng arrow chạy trên bề mặt khối, kiểm tra va chạm và clear khi thoát khỏi shape hợp lệ.
+- `VoxelArrowOccupancyManager` theo dõi ô bề mặt nào đang bị arrow chiếm.
+- `VoxelGameManager` quản lý tổng số arrow cần clear và phát tín hiệu thắng/thua.
+- `VoxelLifeSystem` giữ số tim hiện tại và xử lý `OutOfLives`.
+
+## Giao diện game
+
+Flow màn hình hiện tại gồm 2 trạng thái chính:
+
+- `Home`: hiển thị tên game, level hiện tại và nút `Play` hoặc `Continue`.
+- `Gameplay`: hiển thị level hiện tại, cụm tim, nút `Back`, `Restart` và shape 3D có thể xoay trực tiếp.
+
+Thông tin người chơi nhìn thấy trong gameplay:
+
+- `Level`: level đang chơi.
+- `Hearts`: số lượt sai còn lại.
+- `Arrow state`: mũi tên thường, mũi tên đang chạy và mũi tên lỗi khi va chạm.
+- `3D board`: hình khối voxel cần xoay để đọc hết đường đi trên các mặt.
+
+## Hình ảnh minh họa
+
+Ảnh chụp 3D chưa có file local trong workspace tại thời điểm mình tách repo, nên mình đã tạo sẵn thư mục `Docs/Screenshots/` và naming manifest để thêm ảnh vào mà không phải sửa cấu trúc repo.
+
+Các tên file nên dùng:
+
+- `home-level-1-continue.png`
+- `gameplay-level-1-flat.png`
+- `gameplay-level-1-shell.png`
+- `gameplay-level-1-rotated.png`
+- `home-level-2-play.png`
+- `gameplay-level-2-collision-a.png`
+- `gameplay-level-2-collision-b.png`
+- `gameplay-level-7.png`
+- `gameplay-level-7-collision.png`
+- `gameplay-level-8.png`
+- `gameplay-level-8-collision.png`
+- `home-level-8-continue.png`
+- `gameplay-level-9.png`
+- `gameplay-level-10.png`
+
+## Chạy project
+
+1. Mở project bằng `Unity 2022.3.62f3`.
+2. Mở scene `Assets/_Project/Scenes/CubePrototype.unity`.
+3. Nhấn `Play` trong Unity Editor.
+4. Nếu muốn hoàn thiện phần minh họa trên GitHub, lưu screenshot 3D vào `Docs/Screenshots/` theo đúng tên file ở trên.

@@ -1,0 +1,1520 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 27c9771f57275e041912fa92423c35f2, type: 3}
+  m_Name: Voxel_Level_007
+  m_EditorClassIdentifier: 
+  levelId: voxel_level_007
+  startLives: 3
+  blocks:
+  - x: 0
+    y: 0
+    z: 0
+  - x: 1
+    y: 0
+    z: 0
+  - x: 2
+    y: 0
+    z: 0
+  - x: 3
+    y: 0
+    z: 0
+  - x: 4
+    y: 0
+    z: 0
+  - x: 0
+    y: 1
+    z: 0
+  - x: 1
+    y: 1
+    z: 0
+  - x: 2
+    y: 1
+    z: 0
+  - x: 3
+    y: 1
+    z: 0
+  - x: 4
+    y: 1
+    z: 0
+  - x: 0
+    y: 2
+    z: 0
+  - x: 1
+    y: 2
+    z: 0
+  - x: 2
+    y: 2
+    z: 0
+  - x: 3
+    y: 2
+    z: 0
+  - x: 4
+    y: 2
+    z: 0
+  - x: 0
+    y: 3
+    z: 0
+  - x: 1
+    y: 3
+    z: 0
+  - x: 2
+    y: 3
+    z: 0
+  - x: 3
+    y: 3
+    z: 0
+  - x: 4
+    y: 3
+    z: 0
+  - x: 0
+    y: 4
+    z: 0
+  - x: 1
+    y: 4
+    z: 0
+  - x: 2
+    y: 4
+    z: 0
+  - x: 3
+    y: 4
+    z: 0
+  - x: 4
+    y: 4
+    z: 0
+  - x: 0
+    y: 0
+    z: 1
+  - x: 1
+    y: 0
+    z: 1
+  - x: 2
+    y: 0
+    z: 1
+  - x: 3
+    y: 0
+    z: 1
+  - x: 4
+    y: 0
+    z: 1
+  - x: 0
+    y: 1
+    z: 1
+  - x: 1
+    y: 1
+    z: 1
+  - x: 2
+    y: 1
+    z: 1
+  - x: 3
+    y: 1
+    z: 1
+  - x: 4
+    y: 1
+    z: 1
+  - x: 0
+    y: 2
+    z: 1
+  - x: 1
+    y: 2
+    z: 1
+  - x: 2
+    y: 2
+    z: 1
+  - x: 3
+    y: 2
+    z: 1
+  - x: 4
+    y: 2
+    z: 1
+  - x: 0
+    y: 3
+    z: 1
+  - x: 1
+    y: 3
+    z: 1
+  - x: 2
+    y: 3
+    z: 1
+  - x: 3
+    y: 3
+    z: 1
+  - x: 4
+    y: 3
+    z: 1
+  - x: 0
+    y: 4
+    z: 1
+  - x: 1
+    y: 4
+    z: 1
+  - x: 2
+    y: 4
+    z: 1
+  - x: 3
+    y: 4
+    z: 1
+  - x: 4
+    y: 4
+    z: 1
+  - x: 0
+    y: 0
+    z: 2
+  - x: 1
+    y: 0
+    z: 2
+  - x: 2
+    y: 0
+    z: 2
+  - x: 3
+    y: 0
+    z: 2
+  - x: 4
+    y: 0
+    z: 2
+  - x: 0
+    y: 1
+    z: 2
+  - x: 1
+    y: 1
+    z: 2
+  - x: 2
+    y: 1
+    z: 2
+  - x: 3
+    y: 1
+    z: 2
+  - x: 4
+    y: 1
+    z: 2
+  - x: 0
+    y: 2
+    z: 2
+  - x: 1
+    y: 2
+    z: 2
+  - x: 2
+    y: 2
+    z: 2
+  - x: 3
+    y: 2
+    z: 2
+  - x: 4
+    y: 2
+    z: 2
+  - x: 0
+    y: 3
+    z: 2
+  - x: 1
+    y: 3
+    z: 2
+  - x: 2
+    y: 3
+    z: 2
+  - x: 3
+    y: 3
+    z: 2
+  - x: 4
+    y: 3
+    z: 2
+  - x: 0
+    y: 4
+    z: 2
+  - x: 1
+    y: 4
+    z: 2
+  - x: 2
+    y: 4
+    z: 2
+  - x: 3
+    y: 4
+    z: 2
+  - x: 4
+    y: 4
+    z: 2
+  - x: 0
+    y: 0
+    z: 3
+  - x: 1
+    y: 0
+    z: 3
+  - x: 2
+    y: 0
+    z: 3
+  - x: 3
+    y: 0
+    z: 3
+  - x: 4
+    y: 0
+    z: 3
+  - x: 0
+    y: 1
+    z: 3
+  - x: 1
+    y: 1
+    z: 3
+  - x: 2
+    y: 1
+    z: 3
+  - x: 3
+    y: 1
+    z: 3
+  - x: 4
+    y: 1
+    z: 3
+  - x: 0
+    y: 2
+    z: 3
+  - x: 1
+    y: 2
+    z: 3
+  - x: 2
+    y: 2
+    z: 3
+  - x: 3
+    y: 2
+    z: 3
+  - x: 4
+    y: 2
+    z: 3
+  - x: 0
+    y: 3
+    z: 3
+  - x: 1
+    y: 3
+    z: 3
+  - x: 2
+    y: 3
+    z: 3
+  - x: 3
+    y: 3
+    z: 3
+  - x: 4
+    y: 3
+    z: 3
+  - x: 0
+    y: 4
+    z: 3
+  - x: 1
+    y: 4
+    z: 3
+  - x: 2
+    y: 4
+    z: 3
+  - x: 3
+    y: 4
+    z: 3
+  - x: 4
+    y: 4
+    z: 3
+  - x: 5
+    y: 2
+    z: 0
+  - x: 6
+    y: 2
+    z: 0
+  - x: 5
+    y: 3
+    z: 0
+  - x: 6
+    y: 3
+    z: 0
+  - x: 5
+    y: 4
+    z: 0
+  - x: 6
+    y: 4
+    z: 0
+  - x: 3
+    y: 5
+    z: 0
+  - x: 4
+    y: 5
+    z: 0
+  - x: 5
+    y: 5
+    z: 0
+  - x: 6
+    y: 5
+    z: 0
+  - x: 5
+    y: 2
+    z: 1
+  - x: 6
+    y: 2
+    z: 1
+  - x: 5
+    y: 3
+    z: 1
+  - x: 6
+    y: 3
+    z: 1
+  - x: 5
+    y: 4
+    z: 1
+  - x: 6
+    y: 4
+    z: 1
+  - x: 3
+    y: 5
+    z: 1
+  - x: 4
+    y: 5
+    z: 1
+  - x: 5
+    y: 5
+    z: 1
+  - x: 6
+    y: 5
+    z: 1
+  - x: 5
+    y: 2
+    z: 2
+  - x: 6
+    y: 2
+    z: 2
+  - x: 5
+    y: 3
+    z: 2
+  - x: 6
+    y: 3
+    z: 2
+  - x: 5
+    y: 4
+    z: 2
+  - x: 6
+    y: 4
+    z: 2
+  - x: 3
+    y: 5
+    z: 2
+  - x: 4
+    y: 5
+    z: 2
+  - x: 5
+    y: 5
+    z: 2
+  - x: 6
+    y: 5
+    z: 2
+  - x: 5
+    y: 2
+    z: 3
+  - x: 6
+    y: 2
+    z: 3
+  - x: 5
+    y: 3
+    z: 3
+  - x: 6
+    y: 3
+    z: 3
+  - x: 5
+    y: 4
+    z: 3
+  - x: 6
+    y: 4
+    z: 3
+  - x: 3
+    y: 5
+    z: 3
+  - x: 4
+    y: 5
+    z: 3
+  - x: 5
+    y: 5
+    z: 3
+  - x: 6
+    y: 5
+    z: 3
+  arrows:
+  - arrowId: VoxelArrow_001
+    path:
+    - blockX: 1
+      blockY: 0
+      blockZ: 0
+      faceId: 5
+      u: 0
+      v: 0
+    - blockX: 1
+      blockY: 0
+      blockZ: 1
+      faceId: 5
+      u: 0
+      v: 0
+    - blockX: 0
+      blockY: 0
+      blockZ: 1
+      faceId: 5
+      u: 0
+      v: 0
+    - blockX: 0
+      blockY: 0
+      blockZ: 0
+      faceId: 5
+      u: 0
+      v: 0
+    - blockX: 0
+      blockY: 0
+      blockZ: 0
+      faceId: 1
+      u: 0
+      v: 0
+    - blockX: 0
+      blockY: 0
+      blockZ: 0
+      faceId: 2
+      u: 0
+      v: 0
+    - blockX: 0
+      blockY: 0
+      blockZ: 1
+      faceId: 2
+      u: 0
+      v: 0
+    - blockX: 0
+      blockY: 0
+      blockZ: 2
+      faceId: 2
+      u: 0
+      v: 0
+    - blockX: 0
+      blockY: 0
+      blockZ: 2
+      faceId: 5
+      u: 0
+      v: 0
+    - blockX: 1
+      blockY: 0
+      blockZ: 2
+      faceId: 5
+      u: 0
+      v: 0
+  - arrowId: VoxelArrow_002
+    path:
+    - blockX: 1
+      blockY: 0
+      blockZ: 3
+      faceId: 5
+      u: 0
+      v: 0
+    - blockX: 0
+      blockY: 0
+      blockZ: 3
+      faceId: 5
+      u: 0
+      v: 0
+    - blockX: 0
+      blockY: 0
+      blockZ: 3
+      faceId: 2
+      u: 0
+      v: 0
+    - blockX: 0
+      blockY: 0
+      blockZ: 3
+      faceId: 0
+      u: 0
+      v: 0
+    - blockX: 1
+      blockY: 0
+      blockZ: 3
+      faceId: 0
+      u: 0
+      v: 0
+    - blockX: 2
+      blockY: 0
+      blockZ: 3
+      faceId: 0
+      u: 0
+      v: 0
+    - blockX: 2
+      blockY: 0
+      blockZ: 3
+      faceId: 5
+      u: 0
+      v: 0
+    - blockX: 2
+      blockY: 0
+      blockZ: 2
+      faceId: 5
+      u: 0
+      v: 0
+    - blockX: 2
+      blockY: 0
+      blockZ: 1
+      faceId: 5
+      u: 0
+      v: 0
+    - blockX: 2
+      blockY: 0
+      blockZ: 0
+      faceId: 5
+      u: 0
+      v: 0
+  - arrowId: VoxelArrow_003
+    path:
+    - blockX: 2
+      blockY: 0
+      blockZ: 0
+      faceId: 1
+      u: 0
+      v: 0
+    - blockX: 1
+      blockY: 0
+      blockZ: 0
+      faceId: 1
+      u: 0
+      v: 0
+    - blockX: 1
+      blockY: 1
+      blockZ: 0
+      faceId: 1
+      u: 0
+      v: 0
+    - blockX: 2
+      blockY: 1
+      blockZ: 0
+      faceId: 1
+      u: 0
+      v: 0
+    - blockX: 3
+      blockY: 1
+      blockZ: 0
+      faceId: 1
+      u: 0
+      v: 0
+    - blockX: 3
+      blockY: 0
+      blockZ: 0
+      faceId: 1
+      u: 0
+      v: 0
+  - arrowId: VoxelArrow_004
+    path:
+    - blockX: 4
+      blockY: 1
+      blockZ: 3
+      faceId: 0
+      u: 0
+      v: 0
+    - blockX: 4
+      blockY: 1
+      blockZ: 3
+      faceId: 3
+      u: 0
+      v: 0
+    - blockX: 4
+      blockY: 0
+      blockZ: 3
+      faceId: 3
+      u: 0
+      v: 0
+    - blockX: 4
+      blockY: 0
+      blockZ: 3
+      faceId: 5
+      u: 0
+      v: 0
+    - blockX: 4
+      blockY: 0
+      blockZ: 3
+      faceId: 0
+      u: 0
+      v: 0
+    - blockX: 3
+      blockY: 0
+      blockZ: 3
+      faceId: 0
+      u: 0
+      v: 0
+    - blockX: 3
+      blockY: 0
+      blockZ: 3
+      faceId: 5
+      u: 0
+      v: 0
+    - blockX: 3
+      blockY: 0
+      blockZ: 2
+      faceId: 5
+      u: 0
+      v: 0
+    - blockX: 3
+      blockY: 0
+      blockZ: 1
+      faceId: 5
+      u: 0
+      v: 0
+    - blockX: 3
+      blockY: 0
+      blockZ: 0
+      faceId: 5
+      u: 0
+      v: 0
+  - arrowId: VoxelArrow_005
+    path:
+    - blockX: 3
+      blockY: 1
+      blockZ: 3
+      faceId: 0
+      u: 0
+      v: 0
+    - blockX: 2
+      blockY: 1
+      blockZ: 3
+      faceId: 0
+      u: 0
+      v: 0
+    - blockX: 1
+      blockY: 1
+      blockZ: 3
+      faceId: 0
+      u: 0
+      v: 0
+    - blockX: 0
+      blockY: 1
+      blockZ: 3
+      faceId: 0
+      u: 0
+      v: 0
+    - blockX: 0
+      blockY: 1
+      blockZ: 3
+      faceId: 2
+      u: 0
+      v: 0
+    - blockX: 0
+      blockY: 1
+      blockZ: 2
+      faceId: 2
+      u: 0
+      v: 0
+    - blockX: 0
+      blockY: 1
+      blockZ: 1
+      faceId: 2
+      u: 0
+      v: 0
+    - blockX: 0
+      blockY: 1
+      blockZ: 0
+      faceId: 2
+      u: 0
+      v: 0
+    - blockX: 0
+      blockY: 1
+      blockZ: 0
+      faceId: 1
+      u: 0
+      v: 0
+    - blockX: 0
+      blockY: 2
+      blockZ: 0
+      faceId: 1
+      u: 0
+      v: 0
+  - arrowId: VoxelArrow_006
+    path:
+    - blockX: 0
+      blockY: 2
+      blockZ: 0
+      faceId: 2
+      u: 0
+      v: 0
+    - blockX: 0
+      blockY: 2
+      blockZ: 1
+      faceId: 2
+      u: 0
+      v: 0
+    - blockX: 0
+      blockY: 2
+      blockZ: 2
+      faceId: 2
+      u: 0
+      v: 0
+    - blockX: 0
+      blockY: 2
+      blockZ: 3
+      faceId: 2
+      u: 0
+      v: 0
+    - blockX: 0
+      blockY: 2
+      blockZ: 3
+      faceId: 0
+      u: 0
+      v: 0
+    - blockX: 1
+      blockY: 2
+      blockZ: 3
+      faceId: 0
+      u: 0
+      v: 0
+    - blockX: 2
+      blockY: 2
+      blockZ: 3
+      faceId: 0
+      u: 0
+      v: 0
+    - blockX: 3
+      blockY: 2
+      blockZ: 3
+      faceId: 0
+      u: 0
+      v: 0
+    - blockX: 4
+      blockY: 2
+      blockZ: 3
+      faceId: 0
+      u: 0
+      v: 0
+    - blockX: 5
+      blockY: 2
+      blockZ: 3
+      faceId: 0
+      u: 0
+      v: 0
+  - arrowId: VoxelArrow_007
+    path:
+    - blockX: 5
+      blockY: 2
+      blockZ: 3
+      faceId: 5
+      u: 0
+      v: 0
+    - blockX: 5
+      blockY: 2
+      blockZ: 2
+      faceId: 5
+      u: 0
+      v: 0
+    - blockX: 5
+      blockY: 2
+      blockZ: 1
+      faceId: 5
+      u: 0
+      v: 0
+    - blockX: 5
+      blockY: 2
+      blockZ: 0
+      faceId: 5
+      u: 0
+      v: 0
+    - blockX: 5
+      blockY: 2
+      blockZ: 0
+      faceId: 1
+      u: 0
+      v: 0
+    - blockX: 6
+      blockY: 2
+      blockZ: 0
+      faceId: 1
+      u: 0
+      v: 0
+    - blockX: 6
+      blockY: 2
+      blockZ: 0
+      faceId: 5
+      u: 0
+      v: 0
+    - blockX: 6
+      blockY: 2
+      blockZ: 1
+      faceId: 5
+      u: 0
+      v: 0
+    - blockX: 6
+      blockY: 2
+      blockZ: 2
+      faceId: 5
+      u: 0
+      v: 0
+    - blockX: 6
+      blockY: 2
+      blockZ: 3
+      faceId: 5
+      u: 0
+      v: 0
+  - arrowId: VoxelArrow_008
+    path:
+    - blockX: 6
+      blockY: 2
+      blockZ: 3
+      faceId: 0
+      u: 0
+      v: 0
+    - blockX: 6
+      blockY: 2
+      blockZ: 3
+      faceId: 3
+      u: 0
+      v: 0
+    - blockX: 6
+      blockY: 2
+      blockZ: 2
+      faceId: 3
+      u: 0
+      v: 0
+    - blockX: 6
+      blockY: 2
+      blockZ: 1
+      faceId: 3
+      u: 0
+      v: 0
+    - blockX: 6
+      blockY: 2
+      blockZ: 0
+      faceId: 3
+      u: 0
+      v: 0
+    - blockX: 6
+      blockY: 3
+      blockZ: 0
+      faceId: 3
+      u: 0
+      v: 0
+    - blockX: 6
+      blockY: 3
+      blockZ: 0
+      faceId: 1
+      u: 0
+      v: 0
+    - blockX: 5
+      blockY: 3
+      blockZ: 0
+      faceId: 1
+      u: 0
+      v: 0
+    - blockX: 5
+      blockY: 4
+      blockZ: 0
+      faceId: 1
+      u: 0
+      v: 0
+    - blockX: 6
+      blockY: 4
+      blockZ: 0
+      faceId: 1
+      u: 0
+      v: 0
+  - arrowId: VoxelArrow_009
+    path:
+    - blockX: 6
+      blockY: 4
+      blockZ: 0
+      faceId: 3
+      u: 0
+      v: 0
+    - blockX: 6
+      blockY: 5
+      blockZ: 0
+      faceId: 3
+      u: 0
+      v: 0
+    - blockX: 6
+      blockY: 5
+      blockZ: 0
+      faceId: 1
+      u: 0
+      v: 0
+    - blockX: 5
+      blockY: 5
+      blockZ: 0
+      faceId: 1
+      u: 0
+      v: 0
+    - blockX: 5
+      blockY: 5
+      blockZ: 0
+      faceId: 4
+      u: 0
+      v: 0
+    - blockX: 6
+      blockY: 5
+      blockZ: 0
+      faceId: 4
+      u: 0
+      v: 0
+    - blockX: 6
+      blockY: 5
+      blockZ: 1
+      faceId: 4
+      u: 0
+      v: 0
+    - blockX: 6
+      blockY: 5
+      blockZ: 1
+      faceId: 3
+      u: 0
+      v: 0
+    - blockX: 6
+      blockY: 4
+      blockZ: 1
+      faceId: 3
+      u: 0
+      v: 0
+    - blockX: 6
+      blockY: 3
+      blockZ: 1
+      faceId: 3
+      u: 0
+      v: 0
+  - arrowId: VoxelArrow_010
+    path:
+    - blockX: 6
+      blockY: 3
+      blockZ: 2
+      faceId: 3
+      u: 0
+      v: 0
+    - blockX: 6
+      blockY: 4
+      blockZ: 2
+      faceId: 3
+      u: 0
+      v: 0
+    - blockX: 6
+      blockY: 5
+      blockZ: 2
+      faceId: 3
+      u: 0
+      v: 0
+    - blockX: 6
+      blockY: 5
+      blockZ: 2
+      faceId: 4
+      u: 0
+      v: 0
+    - blockX: 5
+      blockY: 5
+      blockZ: 2
+      faceId: 4
+      u: 0
+      v: 0
+    - blockX: 5
+      blockY: 5
+      blockZ: 1
+      faceId: 4
+      u: 0
+      v: 0
+    - blockX: 4
+      blockY: 5
+      blockZ: 1
+      faceId: 4
+      u: 0
+      v: 0
+    - blockX: 4
+      blockY: 5
+      blockZ: 2
+      faceId: 4
+      u: 0
+      v: 0
+    - blockX: 4
+      blockY: 5
+      blockZ: 3
+      faceId: 4
+      u: 0
+      v: 0
+    - blockX: 5
+      blockY: 5
+      blockZ: 3
+      faceId: 4
+      u: 0
+      v: 0
+  - arrowId: VoxelArrow_011
+    path:
+    - blockX: 6
+      blockY: 5
+      blockZ: 3
+      faceId: 4
+      u: 0
+      v: 0
+    - blockX: 6
+      blockY: 5
+      blockZ: 3
+      faceId: 3
+      u: 0
+      v: 0
+    - blockX: 6
+      blockY: 5
+      blockZ: 3
+      faceId: 0
+      u: 0
+      v: 0
+    - blockX: 5
+      blockY: 5
+      blockZ: 3
+      faceId: 0
+      u: 0
+      v: 0
+    - blockX: 4
+      blockY: 5
+      blockZ: 3
+      faceId: 0
+      u: 0
+      v: 0
+    - blockX: 3
+      blockY: 5
+      blockZ: 3
+      faceId: 0
+      u: 0
+      v: 0
+    - blockX: 3
+      blockY: 5
+      blockZ: 3
+      faceId: 4
+      u: 0
+      v: 0
+    - blockX: 3
+      blockY: 5
+      blockZ: 3
+      faceId: 2
+      u: 0
+      v: 0
+    - blockX: 3
+      blockY: 5
+      blockZ: 2
+      faceId: 2
+      u: 0
+      v: 0
+  - arrowId: VoxelArrow_012
+    path:
+    - blockX: 3
+      blockY: 5
+      blockZ: 2
+      faceId: 4
+      u: 0
+      v: 0
+    - blockX: 3
+      blockY: 5
+      blockZ: 1
+      faceId: 4
+      u: 0
+      v: 0
+    - blockX: 3
+      blockY: 5
+      blockZ: 1
+      faceId: 2
+      u: 0
+      v: 0
+    - blockX: 3
+      blockY: 5
+      blockZ: 0
+      faceId: 2
+      u: 0
+      v: 0
+    - blockX: 3
+      blockY: 5
+      blockZ: 0
+      faceId: 4
+      u: 0
+      v: 0
+    - blockX: 4
+      blockY: 5
+      blockZ: 0
+      faceId: 4
+      u: 0
+      v: 0
+    - blockX: 4
+      blockY: 5
+      blockZ: 0
+      faceId: 1
+      u: 0
+      v: 0
+    - blockX: 3
+      blockY: 5
+      blockZ: 0
+      faceId: 1
+      u: 0
+      v: 0
+    - blockX: 3
+      blockY: 4
+      blockZ: 0
+      faceId: 1
+      u: 0
+      v: 0
+    - blockX: 4
+      blockY: 4
+      blockZ: 0
+      faceId: 1
+      u: 0
+      v: 0
+  - arrowId: VoxelArrow_013
+    path:
+    - blockX: 4
+      blockY: 3
+      blockZ: 0
+      faceId: 1
+      u: 0
+      v: 0
+    - blockX: 3
+      blockY: 3
+      blockZ: 0
+      faceId: 1
+      u: 0
+      v: 0
+    - blockX: 2
+      blockY: 3
+      blockZ: 0
+      faceId: 1
+      u: 0
+      v: 0
+    - blockX: 2
+      blockY: 4
+      blockZ: 0
+      faceId: 1
+      u: 0
+      v: 0
+    - blockX: 2
+      blockY: 4
+      blockZ: 0
+      faceId: 4
+      u: 0
+      v: 0
+    - blockX: 2
+      blockY: 4
+      blockZ: 1
+      faceId: 4
+      u: 0
+      v: 0
+    - blockX: 2
+      blockY: 4
+      blockZ: 2
+      faceId: 4
+      u: 0
+      v: 0
+    - blockX: 2
+      blockY: 4
+      blockZ: 3
+      faceId: 4
+      u: 0
+      v: 0
+    - blockX: 1
+      blockY: 4
+      blockZ: 3
+      faceId: 4
+      u: 0
+      v: 0
+    - blockX: 1
+      blockY: 4
+      blockZ: 2
+      faceId: 4
+      u: 0
+      v: 0
+  - arrowId: VoxelArrow_014
+    path:
+    - blockX: 1
+      blockY: 4
+      blockZ: 1
+      faceId: 4
+      u: 0
+      v: 0
+    - blockX: 1
+      blockY: 4
+      blockZ: 0
+      faceId: 4
+      u: 0
+      v: 0
+    - blockX: 1
+      blockY: 4
+      blockZ: 0
+      faceId: 1
+      u: 0
+      v: 0
+    - blockX: 0
+      blockY: 4
+      blockZ: 0
+      faceId: 1
+      u: 0
+      v: 0
+    - blockX: 0
+      blockY: 4
+      blockZ: 0
+      faceId: 4
+      u: 0
+      v: 0
+    - blockX: 0
+      blockY: 4
+      blockZ: 0
+      faceId: 2
+      u: 0
+      v: 0
+    - blockX: 0
+      blockY: 4
+      blockZ: 1
+      faceId: 2
+      u: 0
+      v: 0
+    - blockX: 0
+      blockY: 4
+      blockZ: 1
+      faceId: 4
+      u: 0
+      v: 0
+    - blockX: 0
+      blockY: 4
+      blockZ: 2
+      faceId: 4
+      u: 0
+      v: 0
+    - blockX: 0
+      blockY: 4
+      blockZ: 3
+      faceId: 4
+      u: 0
+      v: 0
+  - arrowId: VoxelArrow_015
+    path:
+    - blockX: 0
+      blockY: 4
+      blockZ: 3
+      faceId: 0
+      u: 0
+      v: 0
+    - blockX: 1
+      blockY: 4
+      blockZ: 3
+      faceId: 0
+      u: 0
+      v: 0
+    - blockX: 2
+      blockY: 4
+      blockZ: 3
+      faceId: 0
+      u: 0
+      v: 0
+    - blockX: 3
+      blockY: 4
+      blockZ: 3
+      faceId: 0
+      u: 0
+      v: 0
+    - blockX: 4
+      blockY: 4
+      blockZ: 3
+      faceId: 0
+      u: 0
+      v: 0
+    - blockX: 5
+      blockY: 4
+      blockZ: 3
+      faceId: 0
+      u: 0
+      v: 0
+    - blockX: 6
+      blockY: 4
+      blockZ: 3
+      faceId: 0
+      u: 0
+      v: 0
+  - arrowId: VoxelArrow_016
+    path:
+    - blockX: 0
+      blockY: 3
+      blockZ: 3
+      faceId: 2
+      u: 0
+      v: 0
+    - blockX: 0
+      blockY: 3
+      blockZ: 3
+      faceId: 0
+      u: 0
+      v: 0
+    - blockX: 1
+      blockY: 3
+      blockZ: 3
+      faceId: 0
+      u: 0
+      v: 0
+    - blockX: 2
+      blockY: 3
+      blockZ: 3
+      faceId: 0
+      u: 0
+      v: 0
+    - blockX: 3
+      blockY: 3
+      blockZ: 3
+      faceId: 0
+      u: 0
+      v: 0
+    - blockX: 4
+      blockY: 3
+      blockZ: 3
+      faceId: 0
+      u: 0
+      v: 0
+    - blockX: 5
+      blockY: 3
+      blockZ: 3
+      faceId: 0
+      u: 0
+      v: 0
+    - blockX: 6
+      blockY: 3
+      blockZ: 3
+      faceId: 0
+      u: 0
+      v: 0
+    - blockX: 6
+      blockY: 3
+      blockZ: 3
+      faceId: 3
+      u: 0
+      v: 0
+    - blockX: 6
+      blockY: 4
+      blockZ: 3
+      faceId: 3
+      u: 0
+      v: 0
+  - arrowId: VoxelArrow_017
+    path:
+    - blockX: 0
+      blockY: 4
+      blockZ: 3
+      faceId: 2
+      u: 0
+      v: 0
+    - blockX: 0
+      blockY: 4
+      blockZ: 2
+      faceId: 2
+      u: 0
+      v: 0
+    - blockX: 0
+      blockY: 3
+      blockZ: 2
+      faceId: 2
+      u: 0
+      v: 0
+    - blockX: 0
+      blockY: 3
+      blockZ: 1
+      faceId: 2
+      u: 0
+      v: 0
+    - blockX: 0
+      blockY: 3
+      blockZ: 0
+      faceId: 2
+      u: 0
+      v: 0
+    - blockX: 0
+      blockY: 3
+      blockZ: 0
+      faceId: 1
+      u: 0
+      v: 0
+    - blockX: 1
+      blockY: 3
+      blockZ: 0
+      faceId: 1
+      u: 0
+      v: 0
+    - blockX: 1
+      blockY: 2
+      blockZ: 0
+      faceId: 1
+      u: 0
+      v: 0
+    - blockX: 2
+      blockY: 2
+      blockZ: 0
+      faceId: 1
+      u: 0
+      v: 0
+    - blockX: 3
+      blockY: 2
+      blockZ: 0
+      faceId: 1
+      u: 0
+      v: 0
+  - arrowId: VoxelArrow_018
+    path:
+    - blockX: 4
+      blockY: 2
+      blockZ: 0
+      faceId: 1
+      u: 0
+      v: 0
+    - blockX: 4
+      blockY: 1
+      blockZ: 0
+      faceId: 1
+      u: 0
+      v: 0
+    - blockX: 4
+      blockY: 0
+      blockZ: 0
+      faceId: 1
+      u: 0
+      v: 0
+    - blockX: 4
+      blockY: 0
+      blockZ: 0
+      faceId: 5
+      u: 0
+      v: 0
+    - blockX: 4
+      blockY: 0
+      blockZ: 1
+      faceId: 5
+      u: 0
+      v: 0
+    - blockX: 4
+      blockY: 0
+      blockZ: 2
+      faceId: 5
+      u: 0
+      v: 0
+  - arrowId: VoxelArrow_019
+    path:
+    - blockX: 4
+      blockY: 0
+      blockZ: 2
+      faceId: 3
+      u: 0
+      v: 0
+    - blockX: 4
+      blockY: 1
+      blockZ: 2
+      faceId: 3
+      u: 0
+      v: 0
+    - blockX: 4
+      blockY: 1
+      blockZ: 1
+      faceId: 3
+      u: 0
+      v: 0
+    - blockX: 4
+      blockY: 0
+      blockZ: 1
+      faceId: 3
+      u: 0
+      v: 0
+    - blockX: 4
+      blockY: 0
+      blockZ: 0
+      faceId: 3
+      u: 0
+      v: 0
+    - blockX: 4
+      blockY: 1
+      blockZ: 0
+      faceId: 3
+      u: 0
+      v: 0
